@@ -13,3 +13,23 @@ h1 {
   font-size: 18px;
   font-weight: bolder;
 }
+
+.nav-items {
+  display: flex;
+  list-style-type: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-items li {
+  margin: 0 10px;
+  font-size: 1.1rem;
+}
+
+.logo {
+  width: 55px;
+}

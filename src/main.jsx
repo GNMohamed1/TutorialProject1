@@ -4,11 +4,11 @@ import ReactLogo from "./assets/react.svg";
 
 function Header() {
   return (
-    <header>
-      <img src={ReactLogo} className="logo react" alt="React logo" />
+    <header className="navbar">
+      <img src={ReactLogo} className="logo" alt="React logo" />
 
       <nav>
-        <ul>
+        <ul className="nav-items">
           <li>Pricing</li>
           <li>About</li>
           <li>Contact</li>
